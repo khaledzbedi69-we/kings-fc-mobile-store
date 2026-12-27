@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#05070d">
+<title>KINGS FC MOBILE STORE</title>
+<style>
+:root{--bg:#05070d;--panel:#0d1424;--blue:#1265e8;--blue2:#38a0ff;--gold:#e8b84b;--muted:#aab4c7;--line:#23395f}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0,#102957 0,#05070d 48%);color:#f7f8fc;font-family:Arial,Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#05070df2;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.4px}.crown{font-size:34px;color:var(--gold);filter:drop-shadow(0 0 10px #d89d36)}.brand small{display:block;color:#d5dbea;font-size:11px;letter-spacing:2px;margin-top:3px}
+nav{display:flex;gap:22px;color:#e4eaf5;font-weight:700;font-size:14px}nav a:hover{color:var(--gold)}
+.controls{display:flex;align-items:center;gap:10px}select{background:#101b30;color:white;border:1px solid #34517d;border-radius:10px;padding:10px}
+.hero{padding:76px 0 58px;text-align:center;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:20px 5%;border:1px solid #1c4b8a;border-radius:28px;box-shadow:0 0 70px #0755c533,inset 0 0 70px #0755c522;pointer-events:none}
+.kicker{color:var(--gold);font-weight:800;letter-spacing:3px;font-size:13px}.hero h1{font-size:clamp(38px,7vw,76px);line-height:1.04;margin:15px 0 8px;text-shadow:0 4px 30px #1675ff66}.hero h1 span{color:var(--gold)}.hero p{color:#c2cde0;font-size:18px;max-width:650px;margin:16px auto 26px;line-height:1.7}
+.btn{display:inline-block;border:0;border-radius:12px;padding:14px 24px;font-weight:900;cursor:pointer;background:linear-gradient(120deg,#e9bd58,#b98022);color:#10131a;box-shadow:0 8px 24px #d69d3440}.btn.secondary{background:#10264a;color:#fff;border:1px solid #2d67b7;box-shadow:none}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:0 auto 58px}.trust div{background:#0b1322;border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center;color:#dce6f8}.trust b{display:block;color:var(--gold);font-size:20px;margin-bottom:6px}
+section{padding:18px 0 56px}.section-title{text-align:center;font-size:30px;margin:0 0 8px}.section-sub{text-align:center;color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:linear-gradient(160deg,#111d33,#080d17);border:1px solid #29466f;border-radius:18px;padding:22px;min-height:220px;box-shadow:0 14px 34px #0005}.art{height:86px;border-radius:12px;background:radial-gradient(circle at 50% 40%,#1c5fb8,#0b1830 68%);display:grid;place-items:center;font-size:43px;margin-bottom:17px}.card h3{margin:0 0 8px;font-size:19px}.card p{color:var(--muted);line-height:1.55;margin:0 0 16px}.tag{display:inline-block;border:1px solid #3a5e91;color:#bcd8ff;border-radius:30px;padding:6px 10px;font-size:12px}
+.notice{background:#0b1424;border:1px solid #31496d;border-radius:14px;padding:18px;color:#bdc9dc;line-height:1.7;margin-top:20px}
+footer{border-top:1px solid var(--line);padding:28px 0;color:#9eabc1;text-align:center}.footer-brand{color:var(--gold);font-weight:900;font-size:20px;margin-bottom:8px}
+@media(max-width:760px){nav{display:none}.nav{min-height:68px}.brand{font-size:14px}.hero{padding:55px 0 42px}.trust{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.controls select{max-width:112px}.section-title{font-size:26px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#"><span class="crown">♛</span><span>KINGS<small>FC MOBILE STORE</small></span></a>
+  <nav><a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a><a href="#products" data-ar="المنتجات" data-en="Products">المنتجات</a><a href="#about" data-ar="لماذا نحن؟" data-en="Why KINGS?">لماذا نحن؟</a><a href="#contact" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a></nav>
+  <div class="controls"><select id="lang" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option></select></div>
+</div></header>
+<main id="home">
+<div class="wrap">
+  <section class="hero">
+    <div class="kicker" data-ar="متجر الألعاب العالمي" data-en="GLOBAL GAMING STORE">متجر الألعاب العالمي</div>
+    <h1>KINGS <span>FC MOBILE</span><br><span data-ar="STORE" data-en="STORE">STORE</span></h1>
+    <p data-ar="مرحباً بك في KINGS — وجهتك لعالم الألعاب والهدايا والإكسسوارات، بتجربة تسوّق واضحة وسهلة." data-en="Welcome to KINGS — your destination for gaming gifts and accessories, with a clear and simple shopping experience.">مرحباً بك في KINGS — وجهتك لعالم الألعاب والهدايا والإكسسوارات، بتجربة تسوّق واضحة وسهلة.</p>
+    <a class="btn" href="#products" data-ar="تصفح المنتجات" data-en="Explore Products">تصفح المنتجات</a>
+  </section>
+  <div class="trust">
+    <div><b>♛</b><span data-ar="هوية ملكية" data-en="Royal identity">هوية ملكية</span></div>
+    <div><b>＄</b><span data-ar="عرض الأسعار بالدولار" data-en="Prices in USD">عرض الأسعار بالدولار</span></div>
+    <div><b>🌐</b><span data-ar="العربية والإنجليزية" data-en="Arabic & English">العربية والإنجليزية</span></div>
+  </div>
+  <section id="products">
+    <h2 class="section-title" data-ar="أقسام المتجر" data-en="Store Categories">أقسام المتجر</h2>
+    <p class="section-sub" data-ar="سنضيف المنتجات والأسعار بعد تحديد الموردين والمنتجات المسموح ببيعها." data-en="Products and prices will be added after confirming suppliers and permitted items.">سنضيف المنتجات والأسعار بعد تحديد الموردين والمنتجات المسموح ببيعها.</p>
+    <div class="grid">
+      <article class="card"><div class="art">🎮</div><h3 data-ar="إكسسوارات الألعاب" data-en="Gaming Accessories">إكسسوارات الألعاب</h3><p data-ar="منتجات وإكسسوارات مخصصة للاعبين." data-en="Accessories and useful gear for gamers.">منتجات وإكسسوارات مخصصة للاعبين.</p><span class="tag" data-ar="قريباً" data-en="Coming soon">قريباً</span></article>
+      <article class="card"><div class="art">🎁</div><h3 data-ar="هدايا ومنتجات" data-en="Gifts & Merchandise">هدايا ومنتجات</h3><p data-ar="هدايا ومنتجات ألعاب من مصادر موثوقة ومصرّح بها." data-en="Gaming gifts and merchandise from trusted, authorized sources.">هدايا ومنتجات ألعاب من مصادر موثوقة ومصرّح بها.</p><span class="tag" data-ar="قريباً" data-en="Coming soon">قريباً</span></article>
+      <article class="card"><div class="art">💳</div><h3 data-ar="بطاقات رقمية معتمدة" data-en="Authorized Digital Gift Cards">بطاقات رقمية معتمدة</h3><p data-ar="بطاقات رقمية من موزعين معتمدين، عند توفرها." data-en="Digital gift cards from authorized retailers, when available.">بطاقات رقمية من موزعين معتمدين، عند توفرها.</p><span class="tag" data-ar="قريباً" data-en="Coming soon">قريباً</span></article>
+    </div>
+    <div class="notice" data-ar="تنبيه: هذا نموذج أولي للمتجر. لا توجد حالياً عمليات دفع أو طلبات فعلية. سنضيف المنتجات فقط بعد التأكد من أن بيعها مسموح ومن مصدر موثوق." data-en="Notice: This is an initial store prototype. Payments and live orders are not enabled yet. Products will be listed only after confirming they are permitted and sourced from a trusted provider.">تنبيه: هذا نموذج أولي للمتجر. لا توجد حالياً عمليات دفع أو طلبات فعلية. سنضيف المنتجات فقط بعد التأكد من أن بيعها مسموح ومن مصدر موثوق.</div>
+  </section>
+  <section id="about">
+    <h2 class="section-title" data-ar="لماذا KINGS؟" data-en="Why KINGS?">لماذا KINGS؟</h2>
+    <p class="section-sub" data-ar="تصميم واضح، لغة تختارها، وأسعار بالدولار." data-en="A clear design, your choice of language, and USD pricing.">تصميم واضح، لغة تختارها، وأسعار بالدولار.</p>
+  </section>
+  <section id="contact">
+    <h2 class="section-title" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h2>
+    <p class="section-sub" data-ar="سيتم إضافة وسيلة التواصل والطلب عبر واتساب في المرحلة الأخيرة." data-en="The WhatsApp contact and ordering link will be added in the final stage.">سيتم إضافة وسيلة التواصل والطلب عبر واتساب في المرحلة الأخيرة.</p>
+  </section>
+</div>
+</main>
+<footer><div class="wrap"><div class="footer-brand">♛ KINGS FC MOBILE STORE</div><span data-ar="متجر ألعاب عالمي • USD" data-en="Global Gaming Store • USD">متجر ألعاب عالمي • USD</span></div></footer>
+<script>
+const lang=document.getElementById('lang');
+function setLang(value){
+  document.documentElement.lang=value;
+  document.documentElement.dir=value==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-ar]').forEach(el=>{el.textContent=el.dataset[value]});
+  lang.value=value;
+}
+lang.addEventListener('change',e=>setLang(e.target.value));
+setLang('ar');
+</script>
+</body>
+</html>
